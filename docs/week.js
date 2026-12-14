@@ -86,6 +86,7 @@ function render() {
   const match = location.hash.match(/^#day([1-7])$/)
   day = match ? Number(match[1])-1 : 0
   const lesson = lessons[day]
+  get('start05').hidden=day!==0
   document.querySelectorAll('nav a').forEach((a,i)=>a.toggleAttribute('aria-current',i===day))
   document.querySelector('h1').textContent = lesson.title
   document.title = '第 '+(day+1)+' 天 · '+lesson.title

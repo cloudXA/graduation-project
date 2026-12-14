@@ -47,3 +47,5 @@ footer{margin:28px 0;padding:18px 0;border-top:1px solid #cfdddb}footer p{margin
 #audit{padding:8px 0 0;border:0}#report,li button{margin-top:8px}
 ol li{scroll-margin:15px} #meta{font-weight:600}
 @media(min-width:901px){aside{min-width:0}#drawing{scroll-margin:12px}}
+
+#start05:not([hidden]){display:block;background:#fff0cb;border-color:#d09220;color:#714308}

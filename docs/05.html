@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图 05 · 从空白零件到工程图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:#173741;font:16px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+header{background:#153640;color:white}header div,main{max-width:1230px;margin:auto;padding:14px 24px}header div,nav,.row,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header strong{margin-right:auto}a{color:#08685e;text-underline-offset:4px}header a{color:white;font-size:14px}
+button,select{font:inherit;color:#144540;background:white;border:1px solid #b4cfca;border-radius:8px;padding:7px 14px;cursor:pointer}button:hover{border-color:#117868}button:disabled{opacity:.45;cursor:default}
+main{padding-top:24px}h1,h2,p,figure{margin:0}h1{font-size:clamp(22px,3vw,32px);line-height:1.32;margin-bottom:8px}h2{font-size:20px}small,.muted,footer{color:#4c686e;font-size:14px}.row{margin:14px 0}.row select{min-width:0;max-width:100%;flex:1}.row span{font-weight:bold;color:#13685e}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}nav button{text-align:left;border:0;background:#e1ece9;font-weight:600}nav button[aria-current],#pass{background:#10695e;color:white}
+.grid{display:grid;grid-template-columns:1.12fr 1fr;gap:18px;align-items:start}article,figure,details{background:white;border-radius:14px;border:1px solid #d6e4e1;overflow:hidden}article{padding:20px 22px}figure{position:sticky;top:8px}
+figcaption{padding:10px 16px;color:#52676d;font-size:14px}svg{display:block;width:100%;font-family:system-ui,"Microsoft YaHei",sans-serif}
+#art{background:#112e3b}ol{padding:0;list-style:none;counter-reset:n}li{counter-increment:n;padding-left:35px;margin:13px 0;position:relative}li:before{content:counter(n);position:absolute;left:0;top:1px;width:25px;text-align:center;background:#dbefea;border-radius:50%;font-size:14px;font-weight:bold;color:#11695e}
+.call{padding:10px 13px;border-radius:8px;background:#e6f4ee;margin-top:10px;font-size:15px}.fix{background:#fff4dd}.call b{display:block}
+.links{padding:0 16px 12px;font-size:14px}.controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin:16px 0}.controls button:first-child{margin-right:auto}details{padding:12px 16px;margin:12px 0}summary{cursor:pointer;font-weight:bold}details p{margin:10px 0}footer{margin:18px 0}:is(#art,#large) svg text{fill:#e6f8f5;font-size:19px}:is(#art,#large) svg .hi{fill:#ffcc69;font-weight:700}:is(#art,#large) svg .ok{fill:#78ebc8;font-weight:700}
+:is(#art,#large) svg .sm{font-size:16px}:is(#art,#large) svg .ink{fill:#0d3041;font-weight:bold}:is(#art,#large) svg .big{font-size:27px;font-weight:bold}
+#stamp{font-size:14px;color:#176b5b;margin-bottom:6px}
+dialog{width:min(1050px,97vw);border:0;background:#112e3b;border-radius:12px;padding:8px}dialog::backdrop{background:#071e27bf}dialog svg{max-height:82vh}dialog button{display:block;margin-left:auto}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:12px}figure{position:static}header div,main{padding:12px}header strong{width:100%}nav button{font-size:13px;text-align:center;padding:7px 0}article{padding:14px}.row select{flex-basis:100%}.row{gap:5px}.controls button{font-size:14px;padding:9px}.muted{font-size:13px}}
+</style>
+<header><div><strong>支承节　/　图 05　调整套内圈</strong><a href="week.html#day1">返回第一天</a><a href="drawings/05-inner-spacer.jpg" target="_blank">原图 ↗</a><a href="index.html?fig=5#sw" target="_blank">旋转模型 ↗</a></div></header>
+<main>
+<h1>从空白零件到第一张半剖图</h1>
+<p class="muted">跟着中文版 SolidWorks 桌面端操作。先做一步，再比对图形。下图是教学示意，按钮位置可能随版本和工作区变化。</p>
+<div class="row"><span id="total"></span><select aria-label="跳到操作步骤"></select><button id="resume">下一项未完成</button></div>
+<nav aria-label="学习阶段"></nav>
+<div class="grid" style="margin-top:15px">
+<figure><div id="art"></div><figcaption></figcaption><div class="links"><button id="zoom">放大示意图</button><a href="index.html?fig=5#read" target="_blank">逐项看标注 ↗</a><a id="ref" target="_blank" rel="noopener">软件帮助 ↗</a></div></figure>
+<article><div id="stamp"></div><h2></h2><ol></ol><div class="call"><b>做到这里应该看到</b><p id="ok"></p></div><div class="call fix"><b>跟图不一样时</b><p id="fix"></p></div></article>
+</div>
+<div class="controls"><button id="prev">← 上一步</button><button id="pass"></button><button id="next">下一步 →</button></div>
+<details><summary>操作速查与文件清单</summary><p>单击指鼠标左键。右键打开快捷菜单。滚轮缩放，按住中键拖动旋转零件。Esc 结束工具，F 缩放到合适大小，Ctrl+8 正视于选中的平面，Ctrl+7 等轴测。找不到命令时把右上角搜索范围改为“命令”，输入命令名称。工具被禁用时先退出当前命令。</p><p>在同一项目目录保存 05-内圈.SLDPRT、05-内圈.SLDDRW、05-内圈.pdf。另存 37→40→37 联动截图、尺寸差异说明和 AutoCAD 复画文件。参考 STEP 仅用来比对。</p>
+<p>本课详细展开第一天的 SolidWorks 操作。完成后回到第一天，做 AutoCAD 复画及独立验收。计时已包含在原课的同类练习中，初次操作可多留时间。</p></details>
+<footer id="hint">本页勾选与七天验收分开，保存在当前浏览器。勾选代表自查，网页无法读取你的 CAD 文件。七天记录导出不包含本页的小步骤。</footer></main>
+<dialog><button onclick="this.parentElement.close()">关闭 ×</button><div id="large"></div></dialog>
+<script src="05-art.js"></script><script src="05.js"></script></html>
