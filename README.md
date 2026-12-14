@@ -1,5 +1,9 @@
 # Φ172 涡轮钻具 PDC 轴承支承节设计
 
+**[开始七天实战：从第 1 天跟练](https://cloudxa.github.io/graduation-project/week.html#day1)**　·　[下载完整离线练习包](https://cloudxa.github.io/graduation-project/practice.zip)
+
+每天有图纸、操作步骤、知识点、核对题和验收清单。记录保存在当前浏览器，可导出再恢复。离线使用请完整解压，打开 `docs/week.html`。
+
 **[打开二维图与三维模型对照练习](https://cloudxa.github.io/graduation-project/#sw)**　·　[总装原图](docs/drawings/16-assembly.jpg)　·　[原始 DWG](./调整套1.dwg)　·　[离线图册](docs/annotation-offline.zip)
 
 2019 年本科毕业设计。我的工作包括材料选型、公差配合设计，以及用 AutoCAD 绘制总装图、轴承装配图和零件图。这里把旧图整理成一套机械设计与样机装调练习，从一个套筒开始，逐步练到出图、配合计算和装配问题复核。

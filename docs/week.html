@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>机械设计七天实战 · 支承节</title>
+<link rel="stylesheet" href="week.css">
+<header><div class="bar"><strong>支承节　/　七天实战</strong><a href="index.html">二维识图</a><a href="index.html#sw">三维模型</a><a id="pack" href="practice.zip" download>整套离线下载</a></div></header>
+<main>
+<div class="summary"><b id="total"></b><progress max="21" value="0"></progress><button id="save">导出记录</button><label class="import">恢复记录<input type="file" id="load" accept=".json"></label></div>
+<nav aria-label="学习日程"></nav>
+<div id="status" role="status"></div>
+<div class="layout">
+<section>
+<div id="meta"></div><h1></h1><p id="goal"></p>
+<div class="mobile" id="jump"><a href="#drawing">查看今天的图纸 ↓</a></div>
+<div class="concept"><b>先想明白</b><p id="concept"></p></div>
+<h2>跟着做</h2><ol></ol>
+<details><summary id="question"></summary><p id="answer"></p></details>
+<h2>卡住时先查这里</h2><p id="trouble"></p>
+</section>
+<aside>
+<div id="drawing"><div id="figures"></div>
+<a id="raw" target="_blank" rel="noopener"><img alt=""></a>
+<div class="links"><a id="drawingLink" target="_blank" rel="noopener">定位标注 ↗</a><a id="modelLink" target="_blank" rel="noopener">旋转模型 ↗</a><a id="stepLink">下载 STEP</a></div></div>
+<div id="accept"><h2>今日验收 <small></small></h2><div id="checks"></div><p id="output"></p>
+<label for="note">练习记录</label>
+<textarea rows="4" id="note" placeholder="文件名、实测或计算结果、改了哪一项、复验结果与待核问题"></textarea>
+<div id="hint">记录保存在此浏览器，换设备前请导出。</div></div>
+</aside>
+</div>
+<div class="bottom"><button id="prev">← 前一天</button><button id="next">下一天 →</button></div>
+<footer>资料库　<a data-path="docs/annotation-index.md">公差查表</a>　<a data-path="docs/autocad.md">AutoCAD 复画</a>　<a data-path="docs/solidworks-workshop.md">建模速查</a>　<a data-path="docs/check-sheet.md">复核记录卡</a>　<a data-path="docs/interview.md">面试题库</a>　<a data-path="cad/README.md">模型假设</a>　<a data-path="调整套1.dwg">原始 DWG</a>
+<p>建模尺寸单位为 mm。STEP 为单级教学模型，包含简化轮廓。时长按已安装 SolidWorks 估计，可分次练习。导出文件含进度和文字笔记，CAD、PDF 和截图需自行保存在项目目录。</p></footer>
+</main>
+<script src="assets.js"></script><script src="lessons.js"></script><script src="week.js"></script>
+</html>
