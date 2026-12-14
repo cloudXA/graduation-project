@@ -14,6 +14,8 @@
 
 ## 二维识图与 SolidWorks 装配练习
 
+[进入 SolidWorks 建模模式](https://cloudxa.github.io/graduation-project/#sw)　对照原图和可旋转的教学模型，按 61 个步骤练习建模、剖视和装配。
+
 1. [16 张图逐张识读：线形、标注、公式和装配关系](docs/drawing-workbook.md)。先拿 05 和 03 算一对孔轴，再用 08 和 09 自查。
 2. [SolidWorks 实操：逐件建模、子装配和整机剖视](docs/solidworks-workshop.md)。从调整套的两同心圆开始，到接头、主轴、花键和轴承分装。
 3. [可打开的三维教学总成（STEP）](cad/support-section-study.step) · [三维预览、13 个分件与模型假设](cad/README.md)。用模型复核轴向位置，并检查下接头与壳体的一处简化轮廓干涉。
