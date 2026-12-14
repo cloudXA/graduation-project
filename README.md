@@ -1,5 +1,7 @@
 # Φ172 涡轮钻具 PDC 轴承支承节设计
 
+**[打开 13 件建模步骤图](https://cloudxa.github.io/graduation-project/sheets/index.html#05)**　每张 18 格，可逐格放大，也可在 [PNG 目录](docs/sheets) 下载原图。离线打开 `docs/sheets/index.html`。
+
 **[开始七天实战：从第 1 天跟练](https://cloudxa.github.io/graduation-project/week.html#day1)**　·　[下载完整离线练习包](https://cloudxa.github.io/graduation-project/practice.zip)
 
 每天有图纸、操作步骤、知识点、核对题和验收清单。记录保存在当前浏览器，可导出再恢复。离线使用请完整解压，打开 `docs/week.html`。

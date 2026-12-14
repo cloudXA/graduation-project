@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13 件 SolidWorks 建模步骤图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f5;color:#183942;font:16px/1.6 system-ui,sans-serif}header{background:#11313f;color:white}main,header div{width:min(1210px,94%);margin:auto;padding:18px 0}header div,.top,nav,.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header strong,h1{margin-right:auto}header a{color:white}a{color:#09665e;text-underline-offset:4px}nav a,button,.download{font:inherit;text-decoration:none;padding:6px 11px;background:white;border:1px solid #bdd0ce;border-radius:8px;color:#11574f;cursor:pointer}nav a[aria-current],.download{background:#12685d;color:white}nav a:hover,button:hover{border-color:#118974}h1{font-size:clamp(21px,3vw,28px);margin-block:12px}p{font-size:14px;color:#4d666b}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}#grid button,#focus{aspect-ratio:600/420;border:0;background:#112e3b no-repeat;background-size:301% 603.57143%;padding:0;cursor:zoom-in;width:100%}#grid button:hover{outline:3px solid #ffba4a}dialog{width:min(95vw,950px,116vh);border:none;background:#13323e;color:white;border-radius:10px;padding:10px}dialog::backdrop{background:#0b202be6}#focus{cursor:default}.bar{justify-content:center}.bar span{margin-right:auto}button:disabled{opacity:.45}[hidden]{display:none!important}@media(max-width:860px){#grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:580px){#grid{grid-template-columns:1fr}nav{gap:5px}nav a,button,.download{font-size:14px;padding:5px 7px}header strong{width:100%}.bar span{font-size:13px}}
+</style>
+<header><div><strong>支承节　/　13 件建模步骤图</strong><a href="../week.html">七天实战</a><a href="../index.html#sw">三维图册</a><a href="../practice.zip" id="pack" download>完整离线包</a></div></header>
+<main><nav aria-label="选择零件"></nav>
+<div class="top"><h1></h1><a id="lesson"></a><a id="raw" target="_blank">原始图纸 ↗</a><a id="model" target="_blank">旋转模型 ↗</a><a id="open" target="_blank">整页大图 ↗</a><a class="download" download>下载 PNG</a></div>
+<p>按从左到右、从上到下的顺序练习。点任意一格放大，键盘 ← → 翻步。尺寸单位 mm，坐标表按 X 和直径列出。示意图采用简化教学模型，未核尺寸不能直接用于加工。</p>
+<section id="grid"></section>
+<p>图 11 是轴承子装配，图 13 为局部剖面，图 16 是总装。装配练习见<a href="../week.html#day6">第六天</a>与<a href="../week.html#day7">第七天</a>。</p>
+</main>
+<dialog><div id="focus"></div><div class="bar"><span></span><button id="prev">← 上一格</button><button id="next">下一格 →</button><button id="close">关闭</button></div></dialog>
+<script src="../assets.js"></script><script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s),dialog=$('dialog')
+let part,step,file
+const pad=id=>String(id).padStart(2,'0')
+for(const id of [5,3,6,8,9,7,1,2,10,14,15,4,12]){
+ const a=document.createElement('a');a.href='#'+pad(id);a.textContent=pad(id)+' '+sheetNames[id];$('nav').append(a)
+}
+function tile(el,k){el.style.backgroundImage='url('+file+')';el.style.backgroundPosition=(k%3)*50+'% '+Math.floor(k/3)*20+'%'}
+function show(k){
+ if(k<0||k>=18)return
+ step=k;tile($('#focus'),k);$('.bar span').textContent='图 '+pad(part)+'　'+(k+1)+' / 18'
+ $('#prev').disabled=k===0;$('#next').disabled=k===17
+ if(!dialog.open)dialog.showModal()
+}
+function render(){
+ if(dialog.open)dialog.close()
+ let id=Number(location.hash.slice(1));part=sheetNames[id]?id:5
+ file=pad(part)+'.png'
+ $('h1').textContent=document.title='图 '+pad(part)+'　'+sheetNames[part]
+ document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.hash==='#'+pad(part)))
+ $('#raw').href='../drawings/'+assets.images[part];$('#model').href='../index.html?fig='+part+'#sw'
+ $('#open').href=$('.download').href=file;$('.download').download=pad(part)+'-'+sheetNames[part]+'.png'
+ $('#lesson').href=part===5?'../05.html':'../week.html#day'+guides[part][1]
+ $('#lesson').textContent=part===5?'18 步详细教程':'第 '+guides[part][1]+' 天详解'
+ $('#grid').replaceChildren(...Array.from({length:18},(_,k)=>{let b=document.createElement('button');b.setAttribute('aria-label','放大第 '+(k+1)+' 步');tile(b,k);b.onclick=()=>show(k);return b}))
+}
+$('#pack').hidden=location.protocol==='file:'
+$('#prev').onclick=()=>show(step-1);$('#next').onclick=()=>show(step+1);$('#close').onclick=()=>dialog.close()
+window.onkeydown=e=>{if(dialog.open&&['ArrowLeft','ArrowRight'].includes(e.key))show(step+(e.key==='ArrowLeft'?-1:1))}
+window.onhashchange=render;render()
+</script></html>

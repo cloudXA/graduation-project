@@ -76,6 +76,8 @@ function chooseFigure(id) {
   pic.src = 'drawings/'+assets.images[id]
   pic.alt = '图 '+id+' '+names[id-1]
   get('raw').href = pic.src
+  get('sheetLink').hidden=!assets.parts[id]
+  get('sheetLink').href='sheets/index.html#'+String(id).padStart(2,'0')
   get('drawingLink').href = 'index.html?fig='+id+'#read'
   get('modelLink').href = 'index.html?fig='+id+'#sw'
   const path = assets.parts[id] ? 'cad/parts/'+assets.parts[id] : 'cad/support-section-study.step'
