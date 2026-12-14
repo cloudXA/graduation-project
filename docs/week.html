@@ -6,7 +6,17 @@
 <link rel="stylesheet" href="week.css">
 <header><div class="bar"><strong>支承节　/　七天实战</strong><a href="index.html">二维识图</a><a href="index.html#sw">三维模型</a><a id="pack" href="practice.zip" download>整套离线下载</a></div></header>
 <main>
-<div class="summary"><b id="total"></b><progress max="21" value="0"></progress><button id="save">导出记录</button><label class="import">恢复记录<input type="file" id="load" accept=".json"></label></div>
+<div class="summary"><b id="total"></b><progress max="100" value="0"></progress><button id="save">导出记录</button><label class="import">恢复记录<input type="file" id="load" accept=".json"></label></div>
+<div id="portfolio"><div><b id="partCount"></b>　<span>点击零件进入对应练习</span></div><div id="parts"></div>
+<p>七个单元共约 25 小时，第七天分四段。可分次完成。先看二维图，自建可修改的特征树，再用 STEP 对照。06、07 为整件包络，总装按单级教学配置练习。此处记录自评，无法自动检查 CAD 文件。</p>
+<details id="audit"><summary>如何验收五项设计能力？查看交付清单与记录模板</summary>
+<p><b>参数化建模</b>　13 份自建 SLDPRT。逐件留存草图、特征树、驱动尺寸变化和恢复记录。局部件与导入文件单独存放。</p>
+<p><b>虚拟装配</b>　11、16 两份 SLDASM。能现场演示同心、重合、距离配合，指出固定件、剩余自由度和各项简化。</p>
+<p><b>配合计算</b>　不用提示算 Φ75、Φ145 的极限间隙，标清单位和图号。用 AutoCAD 复画 05 并解释 DWG 差异。</p>
+<p><b>装配检查</b>　轴肩、套筒和接头各一张带基准的剖视记录。保留干涉检查前后两个版本，写明假设与待核项。</p>
+<p><b>图纸输出</b>　05、14、11、16 的关联图与 PDF，总装爆炸图和 13 项 BOM。换目录重开，按第七天末尾的独立考核复做。</p>
+<p>只有能独立重建、修改、解释并出示文件的内容，才可写为已完成。学习成果限于软件虚拟验证，未涵盖实物装调、量产验证或全级复原。</p>
+<button id="report">导出验收清单与笔记（Markdown）</button></details></div>
 <nav aria-label="学习日程"></nav>
 <div id="status" role="status"></div>
 <div class="layout">
@@ -29,8 +39,8 @@
 </aside>
 </div>
 <div class="bottom"><button id="prev">← 前一天</button><button id="next">下一天 →</button></div>
-<footer>资料库　<a data-path="docs/annotation-index.md">公差查表</a>　<a data-path="docs/autocad.md">AutoCAD 复画</a>　<a data-path="docs/solidworks-workshop.md">建模速查</a>　<a data-path="docs/check-sheet.md">复核记录卡</a>　<a data-path="docs/interview.md">面试题库</a>　<a data-path="cad/README.md">模型假设</a>　<a data-path="调整套1.dwg">原始 DWG</a>
+<footer>SolidWorks 操作参考　<a href="https://help.solidworks.com/2025/chinese-simplified/SolidWorks/sldworks/t_Editing_an_Explode_Step.htm">编辑爆炸步骤</a>　<a href="https://help.solidworks.com/2025/Chinese-simplified/SolidWorks/sldworks/t_creating_boms_parts_assemblies.htm">材料明细表</a>　<a href="https://help.solidworks.com/2025/Chinese-simplified/SolidWorks/sldworks/c_Interference_Detection.htm">干涉检查</a>（联网）<br>资料库　<a data-path="docs/annotation-index.md">公差查表</a>　<a data-path="docs/autocad.md">AutoCAD 复画</a>　<a data-path="docs/solidworks-workshop.md">建模速查</a>　<a data-path="docs/check-sheet.md">复核记录卡</a>　<a data-path="docs/interview.md">面试题库</a>　<a data-path="cad/README.md">模型假设</a>　<a data-path="调整套1.dwg">原始 DWG</a>
 <p>建模尺寸单位为 mm。STEP 为单级教学模型，包含简化轮廓。时长按已安装 SolidWorks 估计，可分次练习。导出文件含进度和文字笔记，CAD、PDF 和截图需自行保存在项目目录。</p></footer>
 </main>
-<script src="assets.js"></script><script src="lessons.js"></script><script src="week.js"></script>
+<script src="assets.js"></script><script src="lessons.js"></script><script src="workshop.js"></script><script src="week.js"></script>
 </html>
