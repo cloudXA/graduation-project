@@ -1,5 +1,7 @@
 # SolidWorks 实操：从一张半剖图到支承节总装
 
+**[16 张图的 130 组标注与手册查表说明](annotation-index.md)**　[下载可点选的离线图册](annotation-offline.zip)。解压后用浏览器打开 HTML，选择图号和标注即可定位放大。
+
 [打开已装好的 STEP 教学总成](../cad/support-section-study.step) · [13 个零件 STEP](../cad/parts) · [逐图识读与公式](drawing-workbook.md) · [模型采用的尺寸与站位](../cad/README.md)
 
 ## 两种练法
