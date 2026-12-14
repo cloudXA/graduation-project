@@ -1,5 +1,7 @@
 # φ172 涡轮钻具 PDC 轴承支承节设计
 
+[在线打开交互图册](https://cloudxa.github.io/graduation-project/)
+
 **[16 张图的 130 组标注与手册查表说明](docs/annotation-index.md)**　[下载可点选的离线图册](docs/annotation-offline.zip)。解压后用浏览器打开 HTML，选择图号和标注即可定位放大。
 
 **本科毕业设计 · 2019.01–2019.06 · AutoCAD 总装、分装及零件出图**
