@@ -1,5 +1,7 @@
 # Φ172 涡轮钻具 PDC 轴承支承节设计
 
+[第零天 · 20 步配置 AutoCAD 和 SolidWorks 模板](https://cloudxa.github.io/graduation-project/00.html)　·　[下载 DXF 练习底图包](https://cloudxa.github.io/graduation-project/templates.zip)　·　[练习查 Φ75 H8](https://cloudxa.github.io/graduation-project/00.html#step8)
+
 **[打开 13 件建模步骤图](https://cloudxa.github.io/graduation-project/sheets/index.html#05)**　每张 18 格，可逐格放大，也可在 [PNG 目录](docs/sheets) 下载原图。离线打开 `docs/sheets/index.html`。
 
 **[开始七天实战：从第 1 天跟练](https://cloudxa.github.io/graduation-project/week.html#day1)**　·　[下载完整离线练习包](https://cloudxa.github.io/graduation-project/practice.zip)

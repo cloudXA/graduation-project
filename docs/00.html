@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第零天 · 机械制图模板</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:#173741;font:16px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+header{background:#153640;color:white}header div,main{max-width:1230px;margin:auto;padding:14px 24px}header div,nav,.row,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header strong{margin-right:auto}a{color:#08685e;text-underline-offset:4px}header a{color:white;font-size:14px}
+button,select{font:inherit;color:#144540;background:white;border:1px solid #b4cfca;border-radius:8px;padding:7px 14px;cursor:pointer}button:hover{border-color:#117868}button:disabled{opacity:.45;cursor:default}
+main{padding-top:24px}h1,h2,p,figure{margin:0}h1{font-size:clamp(22px,3vw,32px);line-height:1.32;margin-bottom:8px}h2{font-size:20px}small,.muted,footer{color:#4c686e;font-size:14px}.row{margin:14px 0}.row select{min-width:0;max-width:100%;flex:1}.row span{font-weight:bold;color:#13685e}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}nav button{text-align:left;border:0;background:#e1ece9;font-weight:600}nav button[aria-current],#pass{background:#10695e;color:white}
+.grid{display:grid;grid-template-columns:1.12fr 1fr;gap:18px;align-items:start}article,figure,details{background:white;border-radius:14px;border:1px solid #d6e4e1;overflow:hidden}article{padding:20px 22px}figure{position:sticky;top:8px}
+figcaption{padding:10px 16px;color:#52676d;font-size:14px}svg{display:block;width:100%;font-family:system-ui,"Microsoft YaHei",sans-serif}
+#art{background:#112e3b}ol{padding:0;list-style:none;counter-reset:n}li{counter-increment:n;padding-left:35px;margin:13px 0;position:relative}li:before{content:counter(n);position:absolute;left:0;top:1px;width:25px;text-align:center;background:#dbefea;border-radius:50%;font-size:14px;font-weight:bold;color:#11695e}
+.call{padding:10px 13px;border-radius:8px;background:#e6f4ee;margin-top:10px;font-size:15px}.fix{background:#fff4dd}.call b{display:block}
+.links{padding:0 16px 12px;font-size:14px}.controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin:16px 0}.controls button:first-child{margin-right:auto}details{padding:12px 16px;margin:12px 0}summary{cursor:pointer;font-weight:bold}details p{margin:10px 0}footer{margin:18px 0}:is(#art,#large) svg text{fill:#e6f8f5;font-size:19px}:is(#art,#large) svg .hi{fill:#ffcc69;font-weight:700}:is(#art,#large) svg .ok{fill:#78ebc8;font-weight:700}
+:is(#art,#large) svg .sm{font-size:16px}:is(#art,#large) svg .ink{fill:#0d3041;font-weight:bold}:is(#art,#large) svg .big{font-size:27px;font-weight:bold}
+#stamp{font-size:14px;color:#176b5b;margin-bottom:6px}
+dialog{width:min(1050px,97vw);border:0;background:#112e3b;border-radius:12px;padding:8px}dialog::backdrop{background:#071e27bf}dialog svg{max-height:82vh}dialog button{display:block;margin-left:auto}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:12px}figure{position:static}header div,main{padding:12px}header strong{width:100%}nav button{font-size:13px;text-align:center;padding:7px 0}article{padding:14px}.row select{flex-basis:100%}.row{gap:5px}.controls button{font-size:14px;padding:9px}.muted{font-size:13px}}
+</style>
+<style>table{width:100%;border-collapse:collapse}th,td{text-align:center;padding:5px;border:1px solid #bed3d2}mark{background:#ffe5ac}#lookup{background:white;border-radius:12px;padding:15px} @media(max-width:750px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}table{font-size:13px}select{max-width:100%}}</style>
+<header><div><strong>第零天　/　机械制图模板</strong><a href="templates.zip" download>下载模板包 ↓</a><a href="week.html">七天实战</a><a href="05.html">图 05 跟练</a></div></header>
+<main><h1>配好 AutoCAD 和 SolidWorks，再画第一件</h1>
+<p class="muted">Windows 中文桌面版 · 20 步操作示意图，菜单随版本有差异。<a href="templates.zip" download>下载 5 份 DXF 底图及说明</a>，解压后跟练。包内不含原生模板，需用本机 CAD 另存。只练 SolidWorks 可先看第 1、2 步，再跳到<a href="#step11">第 11 步</a>。<a href="#step8">练习查 Φ75 H8</a></p>
+<div class="row"><span id="total"></span><select aria-label="跳到操作步骤"></select><button id="resume">下一项未完成</button></div>
+<nav aria-label="学习阶段"></nav>
+<div class="grid" style="margin-top:15px">
+<figure><div id="art"></div><figcaption></figcaption><div class="links"><button id="zoom">放大示意图</button><a href="index.html?fig=5#read" target="_blank">逐项看标注 ↗</a><a id="ref" target="_blank" rel="noopener">软件帮助 ↗</a></div></figure>
+<article><a hidden id="jump" href="#step8">↓ 查看电子书入口与 IT8 查表练习</a><div id="stamp"></div><h2></h2><ol></ol><div class="call"><b>做到这里应该看到</b><p id="ok"></p></div><div class="call fix"><b>跟图不一样时</b><p id="fix"></p></div></article>
+</div>
+<div class="controls"><button id="prev">← 上一步</button><button id="pass"></button><button id="next">下一步 →</button></div>
+
+<section id="lookup" hidden><h2>查表练习 · 图 05 调整套内圈</h2>
+<p>在<a href="https://www.cipread.cn/" target="_blank">化学工业出版社电子图书馆</a>检索“机械设计手册 成大先”，选第六版第 1 卷，第 2 篇 → 第 2 章“极限与配合”。全文取决于机构权限。也可用下面的旧版在线表练习，正式出图应复核项目采用的标准。</p>
+<p>① 在书内搜“标准公差数值”，或打开<a href="https://www.mechtool.cn/drawingandaccuracy/drawingandaccuracy_standardtolerancevalues.html" target="_blank">在线标准公差表</a>。按公称直径 75 找左侧尺寸段，再水平读到 IT8。下表用 μm，1 mm = 1000 μm。</p>
+<table><tr><th>尺寸 mm</th><th>IT6</th><th>IT7</th><th><mark>IT8</mark></th><th>IT9</th></tr><tr><th>50 ＜ D ≤ 80</th><td>19</td><td>30</td><td><mark>46</mark></td><td>74</td></tr></table>
+<p>② 搜“孔的基本偏差”，在<a href="https://www.mechtool.cn/drawingandaccuracy/drawingandaccuracy_basicdeviationvalueofhole.html" target="_blank">孔表</a>找大写 H。下偏差 EI = 0，上偏差 ES = EI + IT8 = 46 μm，换算得 0.046 mm。直接查“孔的极限偏差”表中 H8 一列也可核对上下两个数。</p>
+<p>③ 反查原图。下偏差 0 对应基准孔 H，宽度 0.046 − 0 = 0.046 mm = 46 μm。在这一行找到 46，往上读到 IT8，合起来写 Φ75 H8。换直径时重新选行。</p>
+<details><summary>自己试一下 · 图 03 的轴上偏差 0、下偏差 −0.030，代号和配合是什么？</summary>轴用小写 h，宽度 30 μm 对应 IT7。Φ75 h7 范围 74.970～75.000 mm。若这两面相配，最小直径间隙 75.000 − 75.000 = 0，最大 75.046 − 74.970 = 0.076 mm，属间隙配合。</details></section>
+<details><summary>图层表 · 颜色为 AutoCAD 索引号，线宽用 mm</summary><table><tr><th>图层</th><th>颜色</th><th>线宽</th><th>线型</th></tr><tr><td>01-OUTLINE</td><td>7</td><td>0.50</td><td>Continuous</td></tr><tr><td>02-THIN</td><td>7</td><td>0.25</td><td>Continuous</td></tr><tr><td>03-CENTER</td><td>1</td><td>0.25</td><td>CENTER</td></tr><tr><td>04-HIDDEN</td><td>4</td><td>0.25</td><td>HIDDEN</td></tr><tr><td>05-DIM</td><td>3</td><td>0.25</td><td>Continuous</td></tr><tr><td>06-HATCH</td><td>2</td><td>0.25</td><td>Continuous</td></tr><tr><td>07-THREAD</td><td>6</td><td>0.25</td><td>Continuous</td></tr><tr><td>08-TEXT</td><td>3</td><td>0.25</td><td>Continuous</td></tr><tr><td>09-FRAME</td><td>7</td><td>0.70</td><td>Continuous</td></tr><tr><td>10-GUIDE</td><td>8</td><td>0.13</td><td>Continuous</td></tr><tr><td>11-TITLE</td><td>7</td><td>0.25</td><td>Continuous</td></tr></table><p>10-GUIDE 仅作纸边定位，不打印。</p></details><details><summary>单独下载底图</summary><p><a download href="templates/AC-A3.dxf">AC-A3.dxf</a></p><p><a download href="templates/AC-A4.dxf">AC-A4.dxf</a></p><p><a download href="templates/SW-A3.dxf">SW-A3.dxf</a></p><p><a download href="templates/SW-A4.dxf">SW-A4.dxf</a></p><p><a download href="templates/Test-A4.dxf">Test-A4.dxf</a></p><p><a download href="templates/先读我.txt">先读我.txt</a></p></details>
+<footer id="hint">本页勾选与七天验收分开，保存在当前浏览器。勾选代表自查，网页无法读取你的 CAD 文件。七天记录导出不包含本页的小步骤。</footer></main>
+<dialog><button onclick="this.parentElement.close()">关闭 ×</button><div id="large"></div></dialog>
+<script src="05-art.js"></script><script src="00-art.js"></script><script src="00.js"></script></html>
