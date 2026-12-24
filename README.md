@@ -29,6 +29,14 @@
 
 建议[下载完整仓库](https://github.com/cloudXA/graduation-project/archive/refs/heads/master.zip)并解压，保留 components 和 drawings 的相对位置。使用 SolidWorks 2026 打开工程图时，若提示找不到引用文件，请在 components 中选择同名零件。
 
+## 轴承试装
+
+先打开 [轴承装配体](assemblies/11-轴承装配体.SLDASM)，沿轴线剖切，查看定环背面与轴承套内台阶的定位关系。要查看两侧耐磨片的相对位置，打开 [PDC 推力轴承摩擦副](assemblies/PDC推力轴承摩擦副.SLDASM)。
+
+保留 assemblies 和 components 两个同级目录。若 SolidWorks 提示缺少引用，在 assemblies 中查找子装配体，在 components 中查找零件。详见[装配文件清单与复核步骤](assemblies/README.md)。
+
+**当前仍有装配干涉。** 定环与轴承套的配合尺寸、台阶位置和孔位待复核，模型仅用于试装。
+
 ## 后续设计与交付计划
 
 | 阶段 | 计划内容 | 交付物 |
